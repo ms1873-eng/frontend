@@ -1,0 +1,36 @@
+{
+  "real_fruit_juice": {
+    "id": "real_fruit_juice",
+    "name": "Real Fruit Juice (Mixed)",
+    "category": "Packaged Juice",
+    "score": "3.5",
+    "score_color": "red",
+    "takeaways": [
+      { "type": "red", "text": "High in Sugar" },
+      { "type": "red", "text": "Low Fruit Concentrate" },
+      { "type": "orange", "text": "Contains Additives" }
+    ],
+    "ingredients_html": "Water, Mixed Fruit Concentrate (12.03%), Sugar, Acidity Regulator (INS 330), Antioxidant (INS 300) and Stabilizer (INS 440). CONTAINS PERMITTED NATURAL COLOURS AND ADDED FLAVOURS.",
+    "swap": {
+      "name": "Freshly Squeezed Juice",
+      "description": "Gets a 9.8 rating! It contains 100% fruit, no added sugar, and maximum vitamins."
+    }
+  },
+  "cerelac_kids": {
+    "id": "cerelac_kids",
+    "name": "Cerelac for Kids",
+    "category": "Infant Cereal",
+    "score": "6.5",
+    "score_color": "orange",
+    "takeaways": [
+      { "type": "red", "text": "High Sugar Content" },
+      { "type": "green", "text": "Fortified with Vitamins" },
+      { "type": "green", "text": "Contains Probiotics" }
+    ],
+    "ingredients_html": "Wheat flour, Skimmed Milk Powder, Sugar, Vegetable oils, Minerals (Calcium Carbonate, Ferric pyrophosphate, Zinc sulfate, Potassium iodide), Vitamins, Fish oil (DHA), Probiotics. May contain soya.",
+    "swap": {
+      "name": "Homemade Rice Cereal",
+      "description": "Gets a 9.5 rating! Made from natural ingredients with no added sugar."
+    }
+  }
+}
